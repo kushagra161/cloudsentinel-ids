@@ -22,5 +22,5 @@ jobs:
       - run: terraform init -backend=false
       - run: terraform validate
       - name: Security scan (tfsec via Trivy)
-        uses: aquasecurity/trivy-action@0.24.0
+        uses: aquasecurity/trivy-action@master
         with: {scan-type: config, scan-ref: terraform, severity: "CRITICAL,HIGH"}
