@@ -73,7 +73,7 @@ resource "aws_iam_role" "api" {
 }
 
 resource "aws_iam_role_policy" "api" {
-  role = aws_iam_role.api.id
+  role   = aws_iam_role.api.id
   policy = jsonencode({
     Version = "2012-10-17"
     Statement = [{ Effect = "Allow", Action = ["dynamodb:Query"], Resource = aws_dynamodb_table.detections.arn }]
