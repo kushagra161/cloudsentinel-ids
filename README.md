@@ -1,5 +1,8 @@
 # CloudSentinel — Real-Time Serverless IoT Intrusion Detection on AWS
 
+
+![sentinel](docs/2_sentinel.png)
+
 Takes an ML intrusion-detection model (Random Forest on CICIoT2023 features) out of the notebook and runs it as a **real-time, event-driven, serverless pipeline**: IoT flow records stream into Kinesis, a containerised Lambda classifies them in batches, attacks land in DynamoDB, high-severity incidents fire SNS alerts, and everything is provisioned with Terraform using least-privilege IAM.
 
 ```
