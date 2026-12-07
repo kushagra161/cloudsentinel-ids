@@ -1,0 +1,28 @@
+{
+  "features": [
+    "flow_duration",
+    "Header_Length",
+    "Protocol Type",
+    "Rate",
+    "syn_flag_number",
+    "ack_flag_number",
+    "rst_flag_number",
+    "fin_flag_number",
+    "Tot size",
+    "IAT",
+    "Number",
+    "Magnitue",
+    "Variance",
+    "AVG"
+  ],
+  "classes": [
+    "Benign",
+    "DDoS",
+    "DoS",
+    "Mirai",
+    "Recon",
+    "Spoofing",
+    "Web"
+  ],
+  "macro_f1": 0.9872
+}

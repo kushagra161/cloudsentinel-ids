@@ -1,0 +1,4 @@
+-r requirements-lambda.txt
+boto3
+moto[all]>=5
+pytest
